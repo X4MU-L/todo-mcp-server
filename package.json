@@ -1,0 +1,23 @@
+{
+  "name": "todo-mcp",
+  "version": "1.0.0",
+  "description": "A simple Todo List MCP server for learning",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "todo-mcp": "./index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node index.js"
+  },
+  "keywords": ["mcp", "todo", "learning"],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}
